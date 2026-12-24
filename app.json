@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ربات دنا",
+    "slug": "talashgaran-dena",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.dena.robot"
+    },
+    "ios": {
+      "bundleIdentifier": "com.dena.robot"
+    }
+  }
+}
