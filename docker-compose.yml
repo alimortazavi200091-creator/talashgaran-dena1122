@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  dena-bot:
+    build: .
+    container_name: dena-bot
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - TZ=Asia/Tehran
+    env_file:
+      - .env
